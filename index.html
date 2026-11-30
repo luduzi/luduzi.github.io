@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ① 改这里：浏览器标签页上显示的标题 -->
+  <title>小区生活速查</title>
+  <style>
+    body { margin:0; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+           background:#f6f7f5; color:#22302b; line-height:1.8; }
+    .wrap { max-width:680px; margin:0 auto; padding:32px 20px 64px; }
+    header { padding:28px 0 12px; }
+    h1 { font-size:28px; margin:0 0 8px; }
+    .sub { color:#66756e; font-size:15px; margin:0; }
+    .card { background:#fff; border:1px solid #e3e8e5; border-radius:12px;
+            padding:20px 22px; margin-top:16px; }
+    .card h2 { font-size:18px; margin:0 0 8px; color:#1f6f5c; }
+    .card p { margin:0; font-size:15px; }
+    .tag { display:inline-block; background:#eaf4f0; color:#1f6f5c; font-size:12px;
+           padding:2px 8px; border-radius:20px; margin-bottom:10px; }
+    footer { margin-top:32px; font-size:13px; color:#8a958f; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <!-- ② 改这里：首页大标题 -->
+      <h1>小区生活速查</h1>
+      <!-- ③ 改这里：一句话说明这个站是干什么的 -->
+      <p class="sub">把业主最常问的问题，一次讲清楚。</p>
+    </header>
+
+    <!-- ④ 改这里：下面三张卡片换成你自己的内容。想加第四张，就整块复制一个 .card -->
+    <div class="card">
+      <span class="tag">报修</span>
+      <h2>报修怎么提，最快能上门</h2>
+      <p>写清楚：位置、现象、什么时候开始的、有没有照片。示例文字，请换成你一线遇到的真实情况。</p>
+    </div>
+
+    <div class="card">
+      <span class="tag">费用</span>
+      <h2>物业费里都包含什么</h2>
+      <p>用大白话列清楚包含项和不包含项，别照抄文件里的原话。示例文字，请替换。</p>
+    </div>
+
+    <div class="card">
+      <span class="tag">验房</span>
+      <h2>收房那天要带什么、看什么</h2>
+      <p>列一张能照着做的清单，比如带什么工具、按什么顺序看。示例文字，请替换。</p>
+    </div>
+
+    <footer>
+      <!-- ⑤ 改这里：署名。建议只写昵称，不要写真实姓名和电话 -->
+      <p>由一位物业从业者整理 · 内容仅作经验分享，具体以小区公示和合同约定为准</p>
+    </footer>
+  </div>
+</body>
+</html>
